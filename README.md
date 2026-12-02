@@ -1,22 +1,44 @@
+# 🧪 Spring Boot REST API
+ 
+> 🎓 Lab from the **Ironhack Java AI Backend Development Bootcamp** (2026). Below you'll find what I built, followed by the original lab instructions.
+ 
+## ✅ What I built
+ 
+- **Product API** – full CRUD plus search by category and by price range (`/products/price?min=&max=`)
+- **Customer API** – full CRUD using the email as identifier
+- **API key check** – product endpoints require an `API-KEY` request header
+- **Validation** – request bodies validated with Jakarta Bean Validation (`@Valid`)
+- **Error handling** – custom exceptions (`ProductNotFound`, `InvalidPriceRange`, `InvalidApiKey`) mapped to clean HTTP error responses with `@ExceptionHandler`
+## 📚 Concepts practised
+ 
+REST design, CRUD endpoints, request headers, query parameters, validation, custom exceptions and centralised error handling
+ 
+## 🛠️ Tech
+ 
+Java, Spring Boot, Spring Web, Jakarta Validation
+ 
+---
+ 
+## 📋 Original lab instructions
+ 
 ![logo_ironhack_blue 7](https://user-images.githubusercontent.com/23629340/40541063-a07a0a8a-601a-11e8-91b5-2f13e4e6b441.png)
-
+ 
 # LAB | SpringBoot REST API
-
+ 
 ### Instructions
-
+ 
 1. Fork this repo.
 2. Clone your fork to your local machine.
 3. Solve the challenges.
-
   
 ## Deliverables
-
+ 
 - Upon completion, add your solution to git.
 - Then commit to git and push to your repo on GitHub.
 - Make a pull request and paste the pull request link in the submission field in the Student Portal.
 
 ## Tasks
-
+ 
 1. Create a Spring Boot application using Spring Initializr with the following dependencies:
    - Spring Web
    - Spring Boot DevTools
@@ -76,3 +98,4 @@
 - Use meaningful variable and method names
 - Return appropriate HTTP status codes
 - Include validation messages in responses
+ 
